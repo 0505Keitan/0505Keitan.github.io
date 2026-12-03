@@ -19,7 +19,7 @@ const noto = Noto_Sans_JP({
 
 export const metadata: Metadata = {
   title: "0505Keitan",
-  description: "Software Engineer / Digital Artist",
+  description: "Software Engineer / Digital Artist / Hacker",
 };
 
 export default function RootLayout({
