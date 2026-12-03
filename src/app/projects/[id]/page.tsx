@@ -63,16 +63,6 @@ export default async function ProjectPage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: project.contentHtml }}
       />
 
-      {project.link && (
-        <a
-          href={project.link}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-8 inline-block text-sm"
-        >
-          View project →
-        </a>
-      )}
     </div>
   );
 }
