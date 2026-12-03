@@ -5,7 +5,7 @@ export default function Hero() {
         0505Keitan
       </h1>
       <p className="mt-3 text-lg text-neutral-500">
-        Software Engineer / Digital Artist
+        Software Engineer / Digital Artist / Hacker
       </p>
     </section>
   );
