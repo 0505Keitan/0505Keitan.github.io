@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+body {
+  font-family: var(--font-inter), var(--font-noto), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #000;
+  color: #fff;
+}
+
+a:not(.no-underline) {
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #d4d4d4;
+  transition: text-decoration-color 0.2s;
+}
+
+a:not(.no-underline):hover {
+  text-decoration-color: #000;
+}
