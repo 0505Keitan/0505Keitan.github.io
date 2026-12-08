@@ -1,6 +1,6 @@
 export type Skill = {
   name: string;
-  category: "language" | "framework" | "infrastructure" | "tool";
+  category: "language" | "framework" | "infrastructure" | "tool" | "ai";
 };
 
 export const skills: Skill[] = [
@@ -19,6 +19,11 @@ export const skills: Skill[] = [
   { name: "Git", category: "tool" },
   { name: "Figma", category: "tool" },
   { name: "Linux", category: "tool" },
+
+  { name: "Claude", category: "ai" },
+  { name: "Muse", category: "ai" },
+  { name: "ChatGPT", category: "ai" },
+  { name: "GLM-5.3", category: "ai" },
 ];
 
 export const categoryLabels: Record<Skill["category"], string> = {
@@ -26,4 +31,5 @@ export const categoryLabels: Record<Skill["category"], string> = {
   framework: "Frameworks",
   infrastructure: "Infrastructure",
   tool: "Tools",
+  ai: "AI",
 };

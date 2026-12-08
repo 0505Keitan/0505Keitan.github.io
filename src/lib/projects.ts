@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import { remark } from "remark";
+import gfm from "remark-gfm";
 import html from "remark-html";
 
 const contentDir = path.join(process.cwd(), "content/projects");
@@ -42,7 +43,7 @@ export async function getProject(id: string): Promise<ProjectDetail | null> {
 
   const raw = fs.readFileSync(filePath, "utf-8");
   const { data, content } = matter(raw);
-  const result = await remark().use(html, { sanitize: false }).process(content);
+  const result = await remark().use(gfm).use(html, { sanitize: false }).process(content);
 
   return {
     id,

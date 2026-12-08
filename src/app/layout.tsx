@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Inter, Noto_Sans_JP } from "next/font/google";
 import Script from "next/script";
+import Header from "@/components/header";
 import "./globals.css";
 
-const GA_ID = "G-Z7N0ML4QZX";
+const GA_ID = "";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -38,7 +39,10 @@ export default function RootLayout({
           {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`}
         </Script>
       </head>
-      <body className="bg-white text-neutral-900">{children}</body>
+      <body className="bg-white text-neutral-900">
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }

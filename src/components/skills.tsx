@@ -5,6 +5,7 @@ const categories: Skill["category"][] = [
   "framework",
   "infrastructure",
   "tool",
+  "ai",
 ];
 
 export default function Skills() {
